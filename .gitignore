@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+
+# Security and sensitive data
+keys/
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.*
+
+# User files
+documents/
+encrypted/
+decrypted/
+reports/
+*.rsa
+
+# Development backups
+backup*/
+*.zip
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
